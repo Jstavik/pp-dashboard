@@ -635,6 +635,24 @@
       "http_status": 404,
       "success": false,
       "error": "404 Client Error: Not Found for url: https://www.ice.com/marketdata/publicdocs/mifid/commitment_of_traders/NDEX_FUT_20261218.csv"
+    },
+    {
+      "timestamp": "2026-12-26T12:08:16.998700+00:00",
+      "venue": "IFEU",
+      "report_date": "2026-12-25",
+      "url": "https://www.ice.com/marketdata/publicdocs/mifid/commitment_of_traders/IFEU_FUT_20261225.csv",
+      "http_status": 403,
+      "success": false,
+      "error": "403 Client Error: Forbidden for url: https://www.ice.com/marketdata/publicdocs/mifid/commitment_of_traders/IFEU_FUT_20261225.csv"
+    },
+    {
+      "timestamp": "2026-12-26T12:08:17.013001+00:00",
+      "venue": "NDEX",
+      "report_date": "2026-12-25",
+      "url": "https://www.ice.com/marketdata/publicdocs/mifid/commitment_of_traders/NDEX_FUT_20261225.csv",
+      "http_status": 403,
+      "success": false,
+      "error": "403 Client Error: Forbidden for url: https://www.ice.com/marketdata/publicdocs/mifid/commitment_of_traders/NDEX_FUT_20261225.csv"
     }
   ]
 }
